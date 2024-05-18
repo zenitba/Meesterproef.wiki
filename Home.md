@@ -7,4 +7,3 @@
 * [5. Testen 💡⚡]()
 * [6. Tech Stack 💡⚡]()
 * [7. Standups 💡⚡]()
-* [8. Sprintreview 💡⚡]()
